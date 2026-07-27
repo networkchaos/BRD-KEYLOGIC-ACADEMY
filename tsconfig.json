@@ -1,0 +1,16 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",           // Modern JS output — safe since Node 22 supports it natively
+    "module": "NodeNext",         // Use Node's native ESM module resolution (the modern standard)
+    "moduleResolution": "NodeNext",
+    "strict": true,               // Turns on ALL strict type-checking (no implicit 'any', null checks, etc.)
+    "esModuleInterop": true,      // Lets us import CommonJS packages cleanly
+    "skipLibCheck": true,         // Don't re-check .d.ts files inside node_modules (faster builds)
+    "forceConsistentCasingInFileNames": true, // Prevents import bugs from OS case-sensitivity differences
+    "outDir": "./dist",           // Compiled JS goes here (never edit this folder by hand)
+    "rootDir": "./src",           // Our source of truth
+    "declaration": true           // Also emit .d.ts files, useful once we build the UI on top of this
+  },
+  "include": ["src/**/*.ts"],
+  "exclude": ["node_modules", "dist"]
+}
